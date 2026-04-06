@@ -1,0 +1,15 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 3800
+  },
+  "upstream": {
+    "messagesPath": "/v1/messages",
+    "headers": {
+      "User-Agent": "vibecode2api/1.0"
+    }
+  },
+  "models": {
+    "defaultModel": "claude-opus-4-6"
+  }
+}
